@@ -242,25 +242,38 @@ footer a:hover {
    7. PROFILE PHOTO
 ========================================= */
 
+/* Circular Portrait Container */
 .portrait {
     border: 1px solid var(--line);
     padding: 12px;
     background: var(--surface);
-    transform: rotate(2deg);
-    max-width: 390px;
+
     width: 100%;
+    max-width: 390px;
+
+    border-radius: 50%;
+    aspect-ratio: 1 / 1;
+
     justify-self: end;
 }
 
+
+/* Circular Profile Image */
 .portrait img {
     width: 100%;
-    height: 380px;
+    height: 100%;
+
+    border-radius: 50%;
+
     object-fit: cover;
     object-position: center 30%;
+
     display: block;
     filter: saturate(0.85);
 }
 
+
+/* Portrait Label and Footer */
 .portrait-label,
 .portrait-footer {
     font-size: 10px;
